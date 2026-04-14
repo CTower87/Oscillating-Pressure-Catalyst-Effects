@@ -1,0 +1,1 @@
+This repository includes a variety of notebooks used to evaluate the effects of pressure ocillations on the kienetics of catalytic reactions within porous catalysts. The repository explores a variety of ranges and kienetic models.
